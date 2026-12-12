@@ -1,10 +1,10 @@
 const CACHE_NAME = 'Green -pwa-cache-v6';
 const urlsToCache = [
-    '/maple/',
-    '/maple/index.html',
-    '/maple/manifest.json',
-    '/maple/icon-192x192.png',
-    '/maple/icon-512x512.png'
+    '/hemlock/',
+    '/hemlock/index.html',
+    '/hemlock/manifest.json',
+    '/hemlock/icon-192x192.png',
+    '/hemlock/icon-512x512.png'
 ];
 
 self.addEventListener('install', (event) => {
